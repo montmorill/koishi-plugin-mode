@@ -1,0 +1,12 @@
+commands:
+  mode:
+    description: 进入指令模式
+    options:
+      exit: 退出当前模式
+    messages:
+      entered: 已进入模式：{target}。之后发送的内容都会作为该指令的参数。
+      exited: 已退出模式。
+      current: 当前模式：{target}。发送 mode --exit 退出。
+      inactive: 当前没有处于任何模式。
+      not-found: 找不到指令：{name}
+      invalid: 不能以 mode 自身作为模式。

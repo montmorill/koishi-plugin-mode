@@ -1,0 +1,12 @@
+commands:
+  mode:
+    description: Enter command mode
+    options:
+      exit: Exit the current mode
+    messages:
+      entered: "Entered mode: {target}. All following messages will be passed as its arguments."
+      exited: Exited the mode.
+      current: "Current mode: {target}. Send mode --exit to exit."
+      inactive: Not in any mode.
+      not-found: "Command not found: {name}"
+      invalid: Cannot enter a mode for mode itself.
