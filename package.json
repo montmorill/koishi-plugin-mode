@@ -1,6 +1,6 @@
 {
   "name": "koishi-plugin-mode",
-  "version": "0.0.1",
+  "version": "1.0.0",
   "description": "Enter a mode where all following messages are passed to a command as its arguments.",
   "typings": "lib/index.d.ts",
   "license": "MIT",
